@@ -30,6 +30,9 @@
 - 【AI补充】[longbai/xiaobot](https://github.com/longbai/xiaobot)  
   小爱音箱机器人/智能对话相关项目，偏实用脚本与自动化集成。
 
+- [xqcj/lx06-xiaozhi-native](https://github.com/xqcj/lx06-xiaozhi-native)  
+  小爱音箱 Pro（LX06）原生 C 客户端实现：本地唤醒「你好小智」、本地断句、AW20054 灯环双态呼吸、按播放键退出无提示音，附 OTA 封锁与刷回原厂方案。
+
 ## Home Assistant / 智能家居
 
 - 【原始】[al-one/hass-xiaomi-miot](https://github.com/al-one/hass-xiaomi-miot)  
